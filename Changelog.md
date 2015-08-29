@@ -1,5 +1,3 @@
-# Changelog
-
 ### What's new in GFM version 3:
 
 **Breaking changes:**

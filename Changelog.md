@@ -1,6 +1,6 @@
 ### What's new in GFM version 4:
 **Breaking changes:**
-- dropped support for compilers with a 2.067 frontend. GDC is unsupported until it reaches 2.067.
+- dropped support for compilers with < 2.067 frontend. GDC is unsupported until it reaches 2.067.
 - `gfm:math` has been split in two packages. All things rather useless were put into a `gfm:integers` package which contains:
   * half floating-point numbers in `gfm.integers.half`
   * wide integers in `gfm.integers.wideint`

@@ -7,7 +7,8 @@
   * gfm.integers.fixedpoint  
   * gfm.integers.rational
 - `gfm:image` now depends on `imageformats` version 5. This shouldn't affect your code at all.
-- all `deprecated` aliases and function gone. The `close()` function are gone for real.
+- all `deprecated` aliases and functions gone. The `close()` function are gone for real.
+- no more dependency on the `logger` package. From now on only `std.experimental.logger` is used.
 
 ### What's new in GFM version 3:
 

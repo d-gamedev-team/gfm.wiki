@@ -1,3 +1,14 @@
+### What's new in GFM version 4:
+**Breaking changes:**
+- dropped support for compilers with a 2.067 frontend. GDC is unsupported until it reaches 2.067.
+- `gfm:math` has been split in two packages. All things rather useless were put into a `gfm:integers` package which contains:
+  * gfm.integers.half
+  * gfm.integers.wideint
+  * gfm.integers.fixedpoint  
+  * gfm.integers.rational
+- `gfm:image` now depends on `imageformats` version 5. This shouldn't affect your code at all.
+- all `deprecated` aliases and function gone. The `close()` function are gone for real.
+
 ### What's new in GFM version 3:
 
 **Breaking changes:**

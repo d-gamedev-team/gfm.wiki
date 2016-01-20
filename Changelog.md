@@ -9,6 +9,7 @@
 - `gfm:image` now depends on `imageformats` version 5. This shouldn't affect your code at all.
 - all `deprecated` aliases and functions gone. The `close()` function are gone for real.
 - no more dependency on the `logger` package. From now on only `std.experimental.logger` is used.
+- no more predefined aliases for matrices of unsigned integers.
 
 ### What's new in GFM version 3:
 

@@ -1,4 +1,4 @@
-What's new in GFM version 4:
+### What's new in GFM version 5:
 **Breaking changes:**
 - gfm:net and gfm:enet have been removed. It turns out nobody was using them. If you need them, stay at `~>4.0`.
 

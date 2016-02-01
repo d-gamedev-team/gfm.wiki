@@ -1,6 +1,6 @@
 ### What's new in GFM version 5:
 **Breaking changes:**
-- gfm:net and gfm:enet have been removed. It turns out nobody was using them. If you need them, stay at `~>4.0`.
+- `gfm:net` and `gfm:enet` subpackages have been removed. It turns out nobody was using them. If you need them, stay at `~>4.0`.
 
 ### What's new in GFM version 4:
 **Breaking changes:**

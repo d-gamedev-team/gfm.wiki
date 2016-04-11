@@ -1,3 +1,15 @@
+### What's new in GFM version 6:
+**Breaking changes:**
+
+- the package `gfm:image` has been remvoed and merged into `dplug:gui` package. You can use `imageformats` directly or copy/paste `stb_truetype.d` in your project if this is a problem.
+
+- `gfm.integers.rational` module is gone. Use this package instead: http://code.dlang.org/packages/rationald
+
+- `LockedQueue` has moved to the package `dplug:core` to become `@nogc`.
+
+GFM continues to be less and less useful and server fewer use cases ;)
+
+
 ### What's new in GFM version 5:
 **Breaking changes:**
 - `gfm:net` and `gfm:enet` subpackages have been removed. It turns out nobody was using them. If you need them, stay at `~>4.0`.

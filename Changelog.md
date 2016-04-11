@@ -7,7 +7,7 @@
 
 - `LockedQueue` has moved to the package `dplug:core` to become `@nogc`.
 
-GFM continues to be less and less useful and server fewer use cases ;)
+GFM continues to be less and less useful and serve fewer use cases ;)
 
 
 ### What's new in GFM version 5:

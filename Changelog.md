@@ -1,7 +1,7 @@
 ### What's new in GFM version 6:
 **Breaking changes:**
 
-- the package `gfm:image` has been remvoed and merged into `dplug:gui` package. You can use `imageformats` directly or copy/paste `stb_truetype.d` in your project if this is a problem.
+- the package `gfm:image` has been removed and merged into `dplug:gui` package. You can use `imageformats` directly or copy/paste `stb_truetype.d` in your project if this is a problem.
 
 - `gfm.integers.rational` module is gone. Use this package instead: http://code.dlang.org/packages/rationald
 

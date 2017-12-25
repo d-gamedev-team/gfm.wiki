@@ -3,6 +3,7 @@
 
 - Every wrapper updated to latest derelict-util v3. This restablish compatibility with other Derelict wrapper which may have switched.
 - **Not possible anymore to setup OpenGL versions: the default of DerelictGL3 is used.** No deprecated OpenGL functions are used or made available anymore. The requirements of the latest DerelictGL3 with regards to OpenGL versions are unknown. `gfm.opengl.OpenGL.reload()` changed signature to signal this lack of choice.
+**Please reevaluate if you really want to use gfm:opengl.**
 
 ### What's new in GFM version 6:
 **Breaking changes:**

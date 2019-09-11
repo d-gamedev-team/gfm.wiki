@@ -10,7 +10,7 @@ GFM has been broken down to its more popular components.
 - Removed `gfm:opengl`
 - Remove vector types which are rarely used and were deprecated at v7. This speed-up build times of `gfm:math` a lot
 
-The only survival subpackages are `gfm:math` and `gfm:integers`.
+The only surviving subpackages are `gfm:math` and `gfm:integers`.
 You will probably find something equivalent in the D ecosystem. I don't have the time to maintain that code anymore.
 You can maintain it yourself, or stay at GFM v7.
 

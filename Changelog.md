@@ -1,3 +1,8 @@
+### What's new in GFM in 2021:
+
+GFM will not receive updates anymore. You are welcome to fork it, use version 8, use `dplug:math` or `gfmv7` package instead.
+
+
 ### What's new in GFM version 8:
 
 GFM has been broken down to its more popular components.
